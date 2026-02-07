@@ -24,8 +24,26 @@ Focused on recreating the visual layout and improving core frontend development 
 2. Open `index.html` in your browser  
 
 ---
+## 📂 Folder Structure
+📦 NETFLIX-CLONE-MAIN
+ ┣ 📂 css
+ ┃ ┣ 📜 mediaqueries.css
+ ┃ ┗ 📜 style.css
+ ┃
+ ┣ 📂 image/
+ ┃ 
+ ┣ 📂 js
+ ┃ ┗ 📜 script.js
+ ┃
+ ┣ 📂 svg/
+ ┃
+ ┣ 📜 favicon.ico
+ ┣ 📜 index.html
+ ┗ 📜 README.md
 
+
+---
 ## 👤 Author
 **Ansari Naseem**  
 Frontend Developer | CS Undergraduate  
-🔗 LinkedIn: https://www.linkedin.com/in/naseem-ansari-524964324/
+🔗 LinkedIn: [naseem-ansari-524964324](https://www.linkedin.com/in/naseem-ansari-524964324/)
